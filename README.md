@@ -112,6 +112,20 @@ I enjoy learning new technologies and building intelligent applications that sol
 - Contribute to open-source projects.
 
 ---
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jatin-innovates&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin-innovates&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jatin-innovates&theme=tokyonight&hide_border=true"/>
+</p>
 
 ## 📫 Connect With Me
 
