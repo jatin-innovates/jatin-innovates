@@ -131,6 +131,9 @@ I enjoy learning new technologies and building intelligent applications that sol
 
 - GitHub: [@jatin-innovates](https://github.com/jatin-innovates)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/connect-jatin-chawla/)
+
+
 ---
 
 ⭐ Thanks for visiting my profile!
